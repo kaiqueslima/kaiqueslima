@@ -1,0 +1,30 @@
+# Meu portfólio
+
+Site pessoal e currículo em um único arquivo (`index.html`).
+
+## Como personalizar
+
+Abra o `index.html` em um editor de texto e procure os comentários `EDITE`.
+Troque também o que estiver como "Seu Nome", "seuusuario" e "voce@exemplo.com".
+Para ver o resultado, abra o arquivo no navegador.
+
+## Como publicar no GitHub Pages
+
+1. Entre no GitHub e crie um repositório **público** chamado `seuusuario.github.io`
+   (use o seu nome de usuário).
+2. No repositório, clique em **Add file > Upload files**, envie o `index.html` e o
+   `README.md` e confirme em **Commit changes**.
+3. Vá em **Settings > Pages**. Em *Build and deployment*, escolha
+   **Deploy from a branch**, branch `main`, pasta `/ (root)`, e salve.
+4. Aguarde alguns minutos e acesse `https://seuusuario.github.io`.
+
+Cada alteração enviada ao repositório atualiza o site.
+
+## Currículo em PDF
+
+No site, clique em **Salvar currículo em PDF** e escolha "Salvar como PDF" na janela
+de impressão.
+
+## Privacidade
+
+O site é público. Evite colocar CPF, endereço completo ou outros dados sensíveis.
